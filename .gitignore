@@ -1,0 +1,15 @@
+﻿config.inc.php
+cache/
+files/
+public/
+vendor/
+lib/pkp/lib/vendor/
+node_modules/
+plugins/**/node_modules/
+plugins/**/dist/
+plugins/**/build/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
